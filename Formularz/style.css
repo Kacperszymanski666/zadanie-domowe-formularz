@@ -1,0 +1,24 @@
+body{
+    background: lightgray;
+    font-family: Arial;
+}
+
+.box{
+    width: 400px;
+    margin: auto;
+    margin-top: 100px;
+    background: white;
+    padding: 20px;
+    text-align: center;
+}
+
+input, textarea{
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+button{
+    margin-top: 10px;
+    padding: 10px;
+}
